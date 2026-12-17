@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I’m Muritala Kafayat Oluwabukola
 
-<!--
-**DevBukola/DevBukola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a junior frontend developer building responsive web interfaces with React, JavaScript, HTML and CSS.
 
-Here are some ideas to get you started:
+**Portfolio:** https://devbukola.vercel.app/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **PaySplit** — A salary-partitioning product frontend with authentication and KYC onboarding
+- **StockBook** — A stock and sales tracker for small shops, built as a team project with Ibrahim Fakoya
+- **Lustré** — A multi-page e-commerce store built with React Router and CSS Modules
+- **Learning Journey** — My smaller practice projects and assignments, organised by area
+
+## Tools I use
+
+HTML · CSS · JavaScript · React · JSX · React Router · Tailwind CSS · CSS Modules · Vite · Git · GitHub
+
+I am also exploring Python and C#.
+
+## My learning journey
+
+My older repositories show my practice work and progress as I learned frontend development. My featured projects show my current level.
+
+I am open to remote roles.
