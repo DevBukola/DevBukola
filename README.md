@@ -1,4 +1,4 @@
-# Hi, I’m Muritala Kafayat Oluwabukola
+# Hello, I am Muritala Kafayat Oluwabukola
 
 I am a junior frontend developer building responsive web interfaces with React, JavaScript, HTML and CSS.
 
